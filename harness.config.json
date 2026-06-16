@@ -1,0 +1,55 @@
+{
+  "required_files": [
+    "README.md",
+    "AGENTS.md",
+    "ARCHITECTURE.md",
+    "HARNESS.md",
+    "harness.config.json",
+    "docs/design-docs/README.md",
+    "docs/product-specs/README.md",
+    "docs/exec-plans/README.md",
+    "docs/exec-plans/active/README.md",
+    "docs/exec-plans/completed/README.md",
+    "docs/references/README.md",
+    "docs/generated/README.md",
+    "docs/quality/README.md",
+    "scripts/harness_check.py"
+  ],
+  "required_dirs": [
+    "docs/design-docs",
+    "docs/product-specs",
+    "docs/exec-plans/active",
+    "docs/exec-plans/completed",
+    "docs/references",
+    "docs/generated",
+    "docs/quality",
+    "scripts"
+  ],
+  "max_agents_lines": 120,
+  "required_plan_sections": [
+    "Documentation impact",
+    "Harness impact",
+    "Tests/verification",
+    "Existing project compatibility"
+  ],
+  "allow_existing_project_mode": true,
+  "placeholder_patterns": [
+    "TODO",
+    "TBD",
+    "{{",
+    "}}",
+    "<fill",
+    "<todo",
+    "未填写"
+  ],
+  "placeholder_allowed_globs": [
+    "harness.config.json",
+    "docs/**/*template*.md",
+    "docs/**/000-template.md"
+  ],
+  "required_agents_phrases": [
+    "空白项目",
+    "已有项目",
+    "活文档规则"
+  ]
+}
